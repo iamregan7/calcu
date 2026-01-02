@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head>
+<title>BMR Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>BMR Calculator</h2>
+<input id='w' placeholder='W'><input id='h' placeholder='H'><input id='a' placeholder='A'>
+<button onclick="calc()">Calculate</button>
+<p id="r"></p>
+<script>
+function calc(){
+r.innerText=(10*w.value+6.25*h.value-5*a.value+5).toFixed(0);
+}
+</script>
+<a href="index.html">Home</a>
+</div>
+</body></html>
